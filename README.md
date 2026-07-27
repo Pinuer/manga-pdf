@@ -12,6 +12,8 @@ Las carpetas temporales se borran solas al terminar (a menos que le pases `--man
 ## Instalación
 
 ```bash
+git clone https://github.com/Pinuer/manga-pdf.git
+cd manga-pdf
 pip install -r requirements.txt
 ```
 
